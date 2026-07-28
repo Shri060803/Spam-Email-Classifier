@@ -79,6 +79,3 @@ tfidf_input = tfidf.transform(vector_input)
 prediction = model.predict(tfidf_input)
 print("Spam" if prediction[0] == 1 else "Ham")
 ```
-
-## 🙏 Acknowledgements
-Built as part of a college ML subject project, with guidance from my subject teacher and ChatGPT.
